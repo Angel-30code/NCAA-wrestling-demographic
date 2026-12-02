@@ -8,7 +8,7 @@ execute:
   warning: false
 ---
 
-This website will explain to you a great majority of wrestling in the past few years. 
+Welcome to the premier source for NCAA Men's Wrestling statistics and analysis. Our database transforms match results into meaningful insights, providing detailed metrics on wrestlers, teams, conferences, and championships across all NCAA divisions. By combining historical records with current-season performance data, we help users uncover trends, compare athletes, and gain a deeper understanding of the sport's competitive landscape. 
 
 ## Top 10 teams by year
 
